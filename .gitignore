@@ -1,5 +1,4 @@
 /node_modules
-api.ts
 .env
 src/config.local.ts
 dist
