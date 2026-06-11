@@ -54,3 +54,11 @@ main { max-width: 1400px; margin: 0 auto; padding: 16px; }
   .home-header { flex-direction: column; gap: 12px; }
   .nav-search__input { width: 100%; }
 }
+
+
+#searchResults {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  width: 100%;
+}
