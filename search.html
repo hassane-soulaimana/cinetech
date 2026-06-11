@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recherche - CineTech</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="page-search">
+    <header class="home-header">
+      <a class="home-logo" href="index.html">CineTech</a>
+      <nav class="home-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="movies.html">Films</a>
+        <a href="series.html">Séries</a>
+
+        <form
+          class="nav-search"
+          id="site-search-form"
+          action="search.html"
+          method="get"
+          role="search"
+          autocomplete="off"
+        >
+          <input
+            id="site-search-input"
+            class="nav-search__input"
+            type="search"
+            name="q"
+            placeholder="Rechercher un film ou une série"
+            autocomplete="off"
+          />
+          <div class="search-suggestions" id="searchSuggestions"></div>
+        </form>
+      </nav>
+    </header>
+
+    <main class="search-page">
+      <section class="page-hero search-hero">
+        <p class="page-kicker">Résultats de recherche</p>
+        <h2 id="searchTitle">Recherche</h2>
+      </section>
+
+      <section class="search-container" id="searchResults"></section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__brand">
+          <a class="home-logo" href="index.html">CineTech</a>
+          <p></p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/search.ts"></script>
+  </body>
+</html>
