@@ -13,9 +13,7 @@ export default defineConfig({
         index: "index.html",
         movies: "movies.html",
         series: "series.html",
-        details: "details.html",
         search: "search.html",
-        favorites: "favorites.html"
       }
     }
   }
